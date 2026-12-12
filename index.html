@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Professor Alan Ribeiro | Educação, Gestão Pública, Projetos e Literatura</title>
-<meta name="claude:search" content="Landing page pessoal do Professor Alan Ribeiro (Alan do Nascimento Ribeiro), professor universitário, contador, mestre em Administração e gestor de projetos. Apresenta formação, trajetória, docência, projetos (ABCSA, Núcleo Educação), produção acadêmica, o romance CONTRASTES e formas de contato. Visual sóbrio em azul-marinho com detalhes dourados, como um site de currículo profissional.">
+<meta name="claude:search" content="Landing page pessoal do Professor Alan Ribeiro (Alan Ribeiro), professor universitário, contador, mestre em Administração e gestor de projetos. Apresenta formação, trajetória, docência, projetos (ABCSA, Núcleo Educação), produção acadêmica, o romance CONTRASTES e formas de contato. Visual sóbrio em azul-marinho com detalhes dourados, como um site de currículo profissional.">
 <meta name="description" content="Conheça a trajetória do Professor Alan Ribeiro, mestre em Administração, contador, gestor de projetos, professor universitário e autor do romance CONTRASTES. Atuação em educação, gestão pública, tecnologia, projetos e impacto socioambiental.">
 <meta property="og:title" content="Professor Alan Ribeiro | Educação, Gestão Pública, Projetos e Literatura">
 <meta property="og:description" content="Professor universitário, contador, mestre em Administração, gestor de projetos e autor do romance CONTRASTES.">
@@ -30,6 +30,7 @@ a{color:var(--link)}
 img{max-width:100%;display:block}
 .wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
 .narrow{max-width:68ch}
+.wide{max-width:none;font-size:1.14rem;line-height:1.8}
 .kick{font:700 .78rem/1 Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:1rem;display:block}
 .sec{padding:clamp(3.5rem,8vw,6rem) 0}.alt{background:var(--soft)}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.75rem 1.5rem;border-radius:6px;font:600 .95rem Inter,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s,background .2s}
@@ -54,8 +55,8 @@ nav a:hover{color:#fff}
 .ph{position:relative;max-width:380px;margin-inline:auto}
 .ph img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;filter:saturate(.95)}
 .ph::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:2px solid var(--gold);border-radius:4px;z-index:-1}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:4rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,.18)}
-.facts b{display:block;font:700 1.25rem Montserrat,sans-serif;color:#fff}
+.facts{display:grid;grid-template-columns:repeat(5,1fr);gap:1.4rem;margin-top:4rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,.18)}
+.facts b{display:block;font:700 1.05rem Montserrat,sans-serif;color:#fff}
 .facts span{font-size:.9rem;color:#b8c8da;line-height:1.5;display:block;margin-top:.25rem}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
@@ -104,7 +105,7 @@ dialog::backdrop{background:rgba(5,12,22,.6)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.btn{transition:none}}
 @media (max-width:860px){
 .mb{display:block}nav{position:absolute;top:100%;left:0;right:0;background:#142B4A;display:none;padding:.5rem 1.25rem 1.2rem}nav.open{display:block}nav ul{flex-direction:column;gap:0}nav a{display:block;padding:.85rem 0;border-bottom:1px solid rgba(255,255,255,.1)}
-.hero{padding-top:7rem}.hero .grid,.two,.f2{grid-template-columns:1fr;gap:2.2rem}.facts{grid-template-columns:1fr 1fr}.ph{max-width:300px;order:-1}.ph::after{inset:10px -10px -10px 10px}
+.hero{padding-top:7rem}.hero .grid,.two,.f2{grid-template-columns:1fr;gap:2.2rem}.facts{grid-template-columns:1fr 1fr}.facts>div:last-child{grid-column:1/-1}.ph{max-width:300px;order:-1}.ph::after{inset:10px -10px -10px 10px}
 .cta .btn{flex:1 1 100%}.tbl th{width:auto;display:block;padding-bottom:0;border:0}.tbl td{display:block}.tbl tr{display:block;border-bottom:1px solid var(--line)}}
 </style>
 </head>
@@ -131,15 +132,17 @@ dialog::backdrop{background:rgba(5,12,22,.6)}
 <a class="btn b1" href="#sobre">Conheça minha trajetória</a>
 <a class="btn b2" href="http://lattes.cnpq.br/3387163417153282" target="_blank" rel="noopener noreferrer">Acesse meu Currículo Lattes</a>
 <a class="btn b3" href="http://literaturaeartedigital.com.br/livros/contrastes/" target="_blank" rel="noopener noreferrer">Conheça CONTRASTES</a>
+<a class="btn b2" href="https://www.linkedin.com/in/professoralanribeiro/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
 </div>
 </div>
 <div class="ph"><img src="images/alanribeiro.png" alt="Retrato do Professor Alan Ribeiro, de óculos e barba, vestindo blazer escuro" fetchpriority="high"></div>
 </div>
 <div class="facts">
-<div><b>Desde 2010</b><span>Docência no ensino superior</span></div>
-<div><b>Mestre</b><span>em Administração pela Unihorizontes</span></div>
-<div><b>Gestão pública</b><span>Auditoria, governança e projetos educacionais</span></div>
+<div><b>Núcleo Educação</b><span>CEO | Desenvolvimento de soluções educacionais e gestão estratégica.</span></div>
 <div><b>ABCSA</b><span>Diretor Presidente do Instituto de Gestão e Desenvolvimento</span></div>
+<div><b>Gestão pública</b><span>Auditoria, Governança e Projetos Educacionais</span></div>
+<div><b>Mestre</b><span>em Administração pela Unihorizontes</span></div>
+<div><b>Ensino superior</b><span>Docente desde 2010</span></div>
 </div>
 </div>
 </section>
@@ -148,12 +151,12 @@ dialog::backdrop{background:rgba(5,12,22,.6)}
 <div class="wrap two">
 <div class="rv">
 <span class="kick">Sobre</span>
-<h2>Alan do Nascimento Ribeiro</h2>
+<h2>Alan Ribeiro</h2>
 <p><strong>Professor universitário, contador, administrador e mestre em Administração.</strong> Possui experiência em gestão pública, auditoria governamental, coordenação acadêmica, projetos educacionais e direção de organizações do terceiro setor. É autor do romance CONTRASTES e criador de um projeto dedicado à literatura e à arte digital.</p>
 <p class="note">Líder multidisciplinar na interseção entre governança pública, educação superior e impacto socioambiental.</p>
 </div>
 <div class="rv narrow">
-<p>Alan do Nascimento Ribeiro é mestre em Administração, especialista em Contabilidade Pública, graduado em Ciências Contábeis pela PUC Minas e em Gestão Pública pela Universidade do Estado de Minas Gerais. Atua como professor universitário, gestor de projetos e dirigente institucional, com experiência em organizações públicas, instituições de ensino superior e entidades do terceiro setor.</p>
+<p>Alan Ribeiro é mestre em Administração, especialista em Contabilidade Pública, graduado em Ciências Contábeis pela PUC Minas e em Gestão Pública pela Universidade do Estado de Minas Gerais. Atua como professor universitário, gestor de projetos e dirigente institucional, com experiência em organizações públicas, instituições de ensino superior e entidades do terceiro setor.</p>
 <p>Na administração pública, exerceu o cargo de Secretário Municipal de Planejamento, Desenvolvimento Econômico e Gestão de Teixeira de Freitas, na Bahia, e presidiu o Conselho do Plano Diretor Urbano do município. Também trabalhou como Auditor Contábil da Polícia Militar de Minas Gerais, com atuação em auditoria governamental, controle interno e gestão de custos.</p>
 <p>Na educação superior, desenvolveu atividades de docência, coordenação acadêmica, pesquisa, extensão e orientação de trabalhos de conclusão de curso. Foi coordenador do curso de Ciências Contábeis do Centro Universitário Estácio de Belo Horizonte e professor visitante da Escola de Contas Professor Pedro Aleixo, vinculada ao Tribunal de Contas do Estado de Minas Gerais.</p>
 <p>Atualmente, preside a ABCSA – Instituto de Gestão e Desenvolvimento, na qual conduz projetos relacionados à educação, inovação tecnológica, desenvolvimento socioambiental e fortalecimento de organizações da sociedade civil. Também desenvolve soluções educacionais pela Núcleo Educação, incluindo cursos, projetos formativos e iniciativas voltadas à modernização da gestão pública.</p>
@@ -190,6 +193,7 @@ dialog::backdrop{background:rgba(5,12,22,.6)}
 <div class="rv">
 <h3>Atuação profissional</h3>
 <ol class="tl">
+<li><time>2026 – presente</time><h3>CEO · Núcleo Educação</h3><p>Direção executiva e desenvolvimento de soluções educacionais, gestão estratégica e consultoria especializada. Atuação na formação e qualificação profissional, modernização da gestão pública e desenvolvimento de projetos de inovação educacional e tecnológica.</p></li>
 <li><time>2021 – presente</time><h3>Diretor Presidente da ABCSA</h3><p>Direção institucional, planejamento estratégico e gestão de projetos em educação, tecnologia e desenvolvimento socioambiental.</p></li>
 <li><time>2022 – 2023</time><h3>Professor visitante · Tribunal de Contas de Minas Gerais</h3><p>Contabilidade Pública na especialização em Finanças Públicas da Escola de Contas Professor Pedro Aleixo.</p></li>
 <li><time>2018 – 2022</time><h3>Professor e coordenador · Estácio Belo Horizonte</h3><p>Docência em Administração e Ciências Contábeis e coordenação do curso de Ciências Contábeis.</p></li>
@@ -207,7 +211,7 @@ dialog::backdrop{background:rgba(5,12,22,.6)}
 
 <section class="sec" id="docencia">
 <div class="wrap">
-<div class="narrow rv">
+<div class="wide rv">
 <span class="kick">Docência</span>
 <h2>Experiência docente</h2>
 <p>A docência ocupa uma parte central da trajetória de Alan Ribeiro. Desde 2010, atuou em cursos de graduação, pós-graduação e formação profissional, com experiência em Ciências Contábeis, Administração, Gestão Pública e áreas relacionadas. Também desenvolveu atividades de coordenação acadêmica, orientação de trabalhos de conclusão de curso, participação em bancas e projetos de pesquisa e extensão.</p>
@@ -222,7 +226,7 @@ dialog::backdrop{background:rgba(5,12,22,.6)}
 <div class="two rv" style="margin-top:2.6rem">
 <div><h3>Instituições</h3>
 <ul class="chips">
-<li>Estácio Belo Horizonte</li><li>Escola de Contas Prof. Pedro Aleixo (TCE-MG)</li><li>IFMG</li><li>Afya Montes Claros</li><li>UniAraxá</li><li>Faculdade Pitágoras · Teixeira de Freitas</li><li>FASB</li><li>Faculdade UNA</li><li>Faculdades Del Rey</li>
+<li>Estácio Belo Horizonte</li><li>Escola de Contas Prof. Pedro Aleixo (TCE-MG)</li><li>IFMG</li><li>UniAraxá</li><li>Faculdade Pitágoras · Teixeira de Freitas</li><li>FASB · Faculdade do Sul da Bahia</li><li>Faculdade UNA</li><li>Faculdades Del Rey</li>
 </ul></div>
 <div><h3>Reconhecimento</h3><p>Escolhido Professor Paraninfo no Centro Universitário Estácio de Belo Horizonte em 2020, com homenagens de turmas de Ciências Contábeis em diferentes períodos da carreira.</p></div>
 </div>
@@ -231,7 +235,7 @@ dialog::backdrop{background:rgba(5,12,22,.6)}
 
 <section class="sec alt" id="atuacao">
 <div class="wrap">
-<div class="narrow rv">
+<div class="wide rv">
 <span class="kick">Áreas de atuação</span>
 <h2>Experiência construída entre a sala de aula e a gestão</h2>
 <p>Minha atuação profissional foi formada em ambientes diferentes, mas conectados por uma mesma responsabilidade: organizar conhecimento, transformar problemas em projetos e acompanhar resultados. É essa experiência que levo para cursos, consultorias, organizações e iniciativas autorais.</p>
@@ -314,13 +318,12 @@ dialog::backdrop{background:rgba(5,12,22,.6)}
 <p>Se você deseja tratar de formação, projetos educacionais, gestão pública, palestras, parcerias institucionais ou do projeto Literatura e Arte Digital, envie uma mensagem pelo formulário ou escolha um dos canais abaixo.</p>
 <ul class="ch">
 <li>Currículo Lattes <a href="http://lattes.cnpq.br/3387163417153282" target="_blank" rel="noopener noreferrer">lattes.cnpq.br/3387163417153282</a></li>
+<li>LinkedIn <a href="https://www.linkedin.com/in/professoralanribeiro/" target="_blank" rel="noopener noreferrer">in/professoralanribeiro</a></li>
 <li>Instagram <a href="https://www.instagram.com/professoralanribeiro/" target="_blank" rel="noopener noreferrer">@professoralanribeiro</a></li>
+<li>Literatura e Arte (site) <a href="https://www.literaturaeartedigital.com.br" target="_blank" rel="noopener noreferrer">literaturaeartedigital.com.br</a></li>
+<li>Literatura e Arte (Instagram) <span>em breve</span></li>
 <li>YouTube <a href="https://www.youtube.com/professoralanribeiro?gl=BR" target="_blank" rel="noopener noreferrer">Professor Alan Ribeiro</a></li>
-<li>LinkedIn <a href="https://www.linkedin.com/in/professoralanribeiro" target="_blank" rel="noopener noreferrer">in/professoralanribeiro</a></li>
-<li>Núcleo Educação <a href="https://www.instagram.com/nucleo_educacao/" target="_blank" rel="noopener noreferrer">@nucleo_educacao</a></li>
-<li>Arte e literatura <a href="https://www.literaturaeartedigital.com.br" target="_blank" rel="noopener noreferrer">literaturaeartedigital.com.br</a></li>
-<li>WhatsApp <span id="wa"><a href="https://wa.me/5582991502755" target="_blank" rel="noopener noreferrer">(82) 9.9150-2755</a></span></li>
-<li>E-mail <span id="em"><a href="mailto:alanribeiro21@yahoo.com.br">alanribeiro21@yahoo.com.br</a></span></li>
+<li>Núcleo Educação <a href="https://www.nucleoeducacao.net.br" target="_blank" rel="noopener noreferrer">nucleoeducacao.net.br</a></li>
 </ul>
 </div>
 <form class="rv" id="f" novalidate>
@@ -342,7 +345,7 @@ dialog::backdrop{background:rgba(5,12,22,.6)}
 
 <footer>
 <div class="wrap">
-<strong style="color:#fff">© 2026 Alan do Nascimento Ribeiro.</strong> Todos os direitos reservados.<br>
+<strong style="color:#fff">© 2026 Alan Ribeiro.</strong> Todos os direitos reservados.<br>
 Professor universitário, gestor de projetos, contador, administrador e autor.
 <ul class="fl">
 <li><button data-d="Política de Privacidade">Política de Privacidade</button></li>
@@ -352,7 +355,7 @@ Professor universitário, gestor de projetos, contador, administrador e autor.
 <li><a href="http://lattes.cnpq.br/3387163417153282" target="_blank" rel="noopener noreferrer">Currículo Lattes</a></li>
 <li><a href="https://www.literaturaeartedigital.com.br" target="_blank" rel="noopener noreferrer">Literatura e Arte Digital</a></li>
 </ul>
-<small>Obras e textos autorais: Alan do Nascimento Ribeiro. Desenvolvimento do site: João Silva Ribeiro · <a href="https://github.com/joaosr8" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/joaosr8/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.</small>
+<small>Obras e textos autorais: Alan Ribeiro. Desenvolvimento do site: João Silva Ribeiro · <a href="https://github.com/joaosr8" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/joaosr8/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.</small>
 </div>
 </footer>
 
@@ -360,14 +363,12 @@ Professor universitário, gestor de projetos, contador, administrador e autor.
 
 <script>
 (function(){
-var C={email:"alanribeiro21@yahoo.com.br",whatsapp:"5582991502755"};
+var C={email:"alanribeiro21@yahoo.com.br"};
 var d=document,q=function(s){return d.querySelector(s)};
 d.documentElement.classList.remove("nojs");
 var mb=q("#mb"),nv=q("#nv");
 mb.addEventListener("click",function(){var o=nv.classList.toggle("open");mb.setAttribute("aria-expanded",o)});
 nv.addEventListener("click",function(e){if(e.target.tagName==="A"){nv.classList.remove("open");mb.setAttribute("aria-expanded","false")}});
-if(C.email)q("#em").innerHTML='<a href="mailto:'+C.email+'">'+C.email+'</a>';
-if(C.whatsapp)q("#wa").innerHTML='<a href="https://wa.me/'+C.whatsapp+'" target="_blank" rel="noopener noreferrer">(82) 9.9150-2755</a>';
 var dg=q("#dg");
 d.querySelectorAll("[data-d]").forEach(function(b){b.addEventListener("click",function(){q("#dt").textContent=b.getAttribute("data-d");if(dg.showModal)dg.showModal()})});
 var st=q("#st");
@@ -377,7 +378,6 @@ if(!f.nome.value.trim()||!/\S+@\S+\.\S+/.test(f.email.value)||!f.msg.value.trim(
 if(!f.ok.checked){st.textContent="Marque a caixa de consentimento para enviar.";return}
 var t="Nome: "+f.nome.value+"\nE-mail: "+f.email.value+"\nTelefone: "+f.tel.value+"\nInstituição: "+f.org.value+"\nAssunto: "+f.assunto.value+"\n\n"+f.msg.value;
 if(C.email){location.href="mailto:"+C.email+"?subject="+encodeURIComponent("Contato pelo site: "+f.assunto.value)+"&body="+encodeURIComponent(t);st.textContent="Abrindo seu aplicativo de e-mail para concluir o envio."}
-else if(C.whatsapp){window.open("https://wa.me/"+C.whatsapp+"?text="+encodeURIComponent(t),"_blank","noopener");st.textContent="Abrindo o WhatsApp para concluir o envio."}
 else{st.textContent="O envio por formulário ainda está sendo configurado. Por enquanto, use o Instagram ou o LinkedIn acima."}
 });
 var els=d.querySelectorAll(".rv");
