@@ -80,9 +80,14 @@ nav a:hover{color:#fff}
 .art h2,.art h3{color:#fff}.art .kick{color:var(--gold)}.art p{color:#cfdae8}
 .cover{width:min(300px,80%);height:auto;margin-inline:auto;border-radius:3px 8px 8px 3px;box-shadow:0 24px 50px rgba(0,0,0,.45)}
 .isbn{display:inline-block;border:1px solid rgba(181,138,58,.6);color:#e3c98f;padding:.3rem .8rem;border-radius:4px;font-size:.85rem;margin-bottom:1.2rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem 2rem;background:#142B4A;color:#fff;border-radius:10px;padding:1.8rem 2rem;margin:2rem 0}
+.stats b{display:block;font:700 1.7rem Montserrat,sans-serif}.stats span{font-size:.95rem;color:#b8c8da}
+.rc{list-style:none;margin:2rem 0 0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.rc li{display:flex;gap:1rem;padding:1.4rem 1.6rem;border-bottom:1px solid var(--line)}.rc li:last-child{border:0}
+.rc svg{flex:none;color:var(--blue);margin-top:.2rem}.rc time{font:700 .85rem Montserrat;color:var(--blue)}.rc h3{margin:.1rem 0 .2rem;font-size:1.05rem}.rc p{margin:0;color:var(--muted);font-size:.95rem}
 .tbl{width:100%;border-collapse:collapse;font-size:.97rem}
 .tbl th,.tbl td{text-align:left;padding:1rem .9rem;border-bottom:1px solid var(--line);vertical-align:top}
-.tbl th{width:170px;font:700 .78rem Montserrat;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+.tbl th{width:210px;font:700 .78rem Montserrat;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
 .tblw{overflow-x:auto}
 form{display:grid;gap:1rem}
 .f2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
@@ -105,7 +110,7 @@ dialog::backdrop{background:rgba(5,12,22,.6)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.btn{transition:none}}
 @media (max-width:860px){
 .mb{display:block}nav{position:absolute;top:100%;left:0;right:0;background:#142B4A;display:none;padding:.5rem 1.25rem 1.2rem}nav.open{display:block}nav ul{flex-direction:column;gap:0}nav a{display:block;padding:.85rem 0;border-bottom:1px solid rgba(255,255,255,.1)}
-.hero{padding-top:7rem}.hero .grid,.two,.f2{grid-template-columns:1fr;gap:2.2rem}.facts{grid-template-columns:1fr 1fr}.facts>div:last-child{grid-column:1/-1}.ph{max-width:300px;order:-1}.ph::after{inset:10px -10px -10px 10px}
+.hero{padding-top:7rem}.hero .grid,.two,.f2{grid-template-columns:1fr;gap:2.2rem}.facts{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr;padding:1.5rem}.facts>div:last-child{grid-column:1/-1}.ph{max-width:300px;order:-1}.ph::after{inset:10px -10px -10px 10px}
 .cta .btn{flex:1 1 100%}.tbl th{width:auto;display:block;padding-bottom:0;border:0}.tbl td{display:block}.tbl tr{display:block;border-bottom:1px solid var(--line)}}
 </style>
 </head>
@@ -290,23 +295,54 @@ dialog::backdrop{background:rgba(5,12,22,.6)}
 
 <section class="sec" id="producoes">
 <div class="wrap">
-<div class="narrow rv">
+<div class="wide rv">
 <span class="kick">Produções</span>
-<h2>Produção intelectual</h2>
-<p>Pesquisa em Administração e relações de trabalho, conteúdos sobre educação e gestão, participação em eventos acadêmicos e uma nova frente dedicada à ficção e à arte digital.</p>
+<h2>Produção intelectual e acadêmica</h2>
+<p>Produção científica, técnica, educacional e literária, desenvolvida ao longo de uma trajetória dedicada à Administração, à gestão pública e à educação. Abrange publicações acadêmicas, pesquisas científicas, projetos de extensão universitária, participação em comitês científicos, produção de conteúdos digitais e iniciativas no campo da literatura e da arte digital.</p>
+</div>
+<div class="stats rv">
+<div><b>02</b><span>Projetos de pesquisa</span></div>
+<div><b>06</b><span>Orientações de TCC</span></div>
+<div><b>07</b><span>Bancas examinadoras</span></div>
+<div><b>04</b><span>Apresentações de trabalhos</span></div>
+<div><b>16</b><span>Participações em eventos</span></div>
+<div><b>06</b><span>Reconhecimentos acadêmicos</span></div>
 </div>
 <div class="tblw rv"><table class="tbl">
-<tr><th scope="row">Artigo científico</th><td>Relações de Poder e Gênero no Alto Comando da Polícia Militar de Minas Gerais: uma análise da percepção das mulheres policiais. <em>Teoria e Prática em Administração</em>, 2015.</td></tr>
-<tr><th scope="row">Capítulo de livro</th><td>Prazer e Sofrimento no Mundo do Trabalho: análise das vivências dos técnicos administrativos da Rede Federal de Educação Profissional, Científica e Tecnológica de Minas Gerais. 2020.</td></tr>
-<tr><th scope="row">Palestra</th><td>A Transformação Digital do Professor, apresentada em 2020.</td></tr>
-<tr><th scope="row">Livro</th><td>CONTRASTES, romance. ISBN 978-65-02-49991-7.</td></tr>
-<tr><th scope="row">Conteúdo digital</th><td>Produções e aulas nos canais Professor Alan Ribeiro no YouTube e no Instagram.</td></tr>
+<tr><th scope="row">Dissertação de mestrado</th><td>Relações de Poder e Gênero nas Organizações: um estudo de caso no Alto Comando da Polícia Militar de Minas Gerais. Centro Universitário Unihorizontes, 2014.</td></tr>
+<tr><th scope="row">Artigo científico</th><td>Relações de Poder e Gênero no Alto Comando da Polícia Militar de Minas Gerais: uma análise da percepção das mulheres policiais. Revista Teoria e Prática em Administração, v. 5, p. 53-79, 2015.</td></tr>
+<tr><th scope="row">Capítulo de livro</th><td>Prazer e Sofrimento no Mundo do Trabalho: análise das vivências dos técnicos administrativos da Rede Federal de Educação Profissional, Científica e Tecnológica de Minas Gerais. Livro Observatório da Educação Profissional e Tecnológica, p. 351-384, 2020.</td></tr>
+<tr><th scope="row">Projetos de pesquisa</th><td>Coordenação de pesquisas vinculadas ao Observatório da Educação Profissional e Tecnológica, com estudos sobre relações de trabalho, prazer e sofrimento de professores e técnicos administrativos da Rede Federal de Educação. 2019 a 2021.</td></tr>
+<tr><th scope="row">Extensão universitária</th><td>Coordenador do PROJETE (Programa de Jovens Talentos Empreendedores), iniciativa de integração entre teoria e prática, empreendedorismo e prestação de serviços à comunidade. 2018 a 2022.</td></tr>
+<tr><th scope="row">Produção técnica</th><td>Participação no projeto de implantação da Gestão de Custos no Sistema de Saúde da Polícia Militar do Estado de Minas Gerais. 2012.</td></tr>
+<tr><th scope="row">Comitês científicos</th><td>Atuação em comitês de iniciação científica, pesquisa e extensão, incluindo a coordenação de comitês e a organização de seminários acadêmicos do Centro Universitário Estácio de Belo Horizonte. 2020 a 2021.</td></tr>
+<tr><th scope="row">Orientação acadêmica</th><td>Orientação de trabalhos de conclusão de curso e participação em bancas examinadoras nas áreas de Administração, Ciências Contábeis, empreendedorismo, governança e gestão pública.</td></tr>
+<tr><th scope="row">Palestras e seminários</th><td>Apresentações sobre transformação digital do professor, educação profissional e tecnológica, relações de trabalho e Imposto de Renda Pessoa Física. 2008 a 2020.</td></tr>
+<tr><th scope="row">Produção literária</th><td>CONTRASTES, romance de autoria de Alan Ribeiro. ISBN 978-65-02-49991-7.</td></tr>
+<tr><th scope="row">Conteúdo digital</th><td>Produção de conteúdos educacionais, videoaulas e materiais sobre Administração, Contabilidade, educação e gestão.</td></tr>
+<tr><th scope="row">Produção artística</th><td>Desenvolvimento de obras de arte digital e projetos criativos que exploram a integração entre literatura, tecnologia e expressão artística.</td></tr>
 </table></div>
 <div class="cta rv">
 <a class="btn b4" href="http://lattes.cnpq.br/3387163417153282" target="_blank" rel="noopener noreferrer">Consultar produção no Lattes</a>
-<a class="btn b5" href="https://www.youtube.com/professoralanribeiro?gl=BR" target="_blank" rel="noopener noreferrer">Acessar o canal no YouTube</a>
 <a class="btn b5" href="http://literaturaeartedigital.com.br/livros/contrastes/" target="_blank" rel="noopener noreferrer">Conhecer CONTRASTES</a>
+<a class="btn b5" href="https://www.literaturaeartedigital.com.br" target="_blank" rel="noopener noreferrer">Literatura e Arte Digital</a>
 </div>
+</div>
+</section>
+
+<section class="sec alt" id="reconhecimentos">
+<div class="wrap">
+<div class="wide rv">
+<span class="kick">Reconhecimentos</span>
+<h2>Prêmios e homenagens</h2>
+<p>Reconhecimento pela atuação docente e pela contribuição à formação acadêmica e profissional de estudantes do ensino superior.</p>
+</div>
+<ul class="rc rv">
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5 7 21l5-3 5 3-1.5-7.5"/></svg><div><time>2020</time><h3>Professor Paraninfo</h3><p>Centro Universitário Estácio de Belo Horizonte.</p></div></li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5 7 21l5-3 5 3-1.5-7.5"/></svg><div><time>2013</time><h3>Professor Homenageado</h3><p>Curso de Ciências Contábeis · Faculdade Pitágoras.</p></div></li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5 7 21l5-3 5 3-1.5-7.5"/></svg><div><time>2012</time><h3>Professor Homenageado</h3><p>Curso de Ciências Contábeis · Faculdade Pitágoras · Primeiro e segundo semestres.</p></div></li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5 7 21l5-3 5 3-1.5-7.5"/></svg><div><time>2011</time><h3>Professor Homenageado</h3><p>Curso de Ciências Contábeis · Faculdade Pitágoras · Primeiro e segundo semestres.</p></div></li>
+</ul>
 </div>
 </section>
 
