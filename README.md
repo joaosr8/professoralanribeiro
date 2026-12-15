@@ -6,6 +6,7 @@ Landing page pessoal de Alan Ribeiro, publicada com GitHub Pages em https://www.
 
 - `index.html`: página principal (HTML, CSS e JavaScript em um único arquivo)
 - `termos.html`: Termos de Uso
+- `palestras.html`: página de palestras e formulário de solicitação de proposta
 - `404.html`: página de erro
 - `images/alanribeiro.png`: retrato da abertura
 - `images/contrastes.png`: capa do romance CONTRASTES
